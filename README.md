@@ -10,14 +10,14 @@ This repository hosts the official desktop releases for macOS and Windows. To le
 
 ## Download
 
-The latest release is **Symbology 0.1.6**.
+Download the latest installer for your platform.
 
-| Platform | System | Download |
-| --- | --- | --- |
-| macOS | Apple silicon (M1 or newer), macOS 12+ | [Download `.dmg`](https://github.com/hantaoZhangrichard/symbology-downloads/releases/download/v0.1.6/Symbology-0.1.6-arm64.dmg) |
-| Windows | 64-bit Windows | [Download `.exe`](https://github.com/hantaoZhangrichard/symbology-downloads/releases/download/v0.1.6/Symbology-Setup-0.1.6-x64.exe) |
+| Platform | System | Version | Download |
+| --- | --- | --- | --- |
+| macOS | Apple silicon (M1 or newer), macOS 12+ | 0.1.9 | [Download `.dmg`](https://github.com/hantaoZhangrichard/symbology-downloads/releases/download/v0.1.9/Symbology-0.1.9-arm64.dmg) |
+| Windows | 64-bit Windows | 0.1.7 | [Download `.exe`](https://github.com/hantaoZhangrichard/symbology-downloads/releases/download/v0.1.7/Symbology-Setup-0.1.7-x64.exe) |
 
-You can also browse the [latest release and all available files](https://github.com/hantaoZhangrichard/symbology-downloads/releases/latest).
+You can also browse [all releases and their files](https://github.com/hantaoZhangrichard/symbology-downloads/releases).
 
 ## Install
 
@@ -39,19 +39,19 @@ Use the SHA-256 checksum for your installer to verify that the download is compl
 
 | File | SHA-256 |
 | --- | --- |
-| `Symbology-0.1.6-arm64.dmg` | `748562c4b41eaaf7102374d80a8544e31cdb7a065534c7df1840e2f477c2c281` |
-| `Symbology-Setup-0.1.6-x64.exe` | `e36a15327347ae9e118a62a5cc1c47665d0d0234905f0bcb3a55d94bcf07b032` |
+| `Symbology-0.1.9-arm64.dmg` | `69bb3c67d3e35bd7d43556ab42d32da0c974320887747c48865dca486086a04b` |
+| `Symbology-Setup-0.1.7-x64.exe` | `5af92ddc99d42ca0454e6effe5f05f0c91fa24d4613bd5db0ad4614706c3ddd3` |
 
 On macOS:
 
 ```sh
-shasum -a 256 Symbology-0.1.6-arm64.dmg
+shasum -a 256 Symbology-0.1.9-arm64.dmg
 ```
 
 On Windows PowerShell:
 
 ```powershell
-Get-FileHash .\Symbology-Setup-0.1.6-x64.exe -Algorithm SHA256
+Get-FileHash .\Symbology-Setup-0.1.7-x64.exe -Algorithm SHA256
 ```
 
 The value printed by the command should match the corresponding checksum above.
