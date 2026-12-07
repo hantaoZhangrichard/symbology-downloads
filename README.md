@@ -39,7 +39,7 @@ Use the SHA-256 checksum for your installer to verify that the download is compl
 
 | File | SHA-256 |
 | --- | --- |
-| `Symbology-0.1.9-arm64.dmg` | `69bb3c67d3e35bd7d43556ab42d32da0c974320887747c48865dca486086a04b` |
+| `Symbology-0.1.9-arm64.dmg` | `8daa6865cac980a2cf95f802edbb0b9f10443fd3a0d8f483b79e9af6e6cfeb68` |
 | `Symbology-Setup-0.1.7-x64.exe` | `5af92ddc99d42ca0454e6effe5f05f0c91fa24d4613bd5db0ad4614706c3ddd3` |
 
 On macOS:
